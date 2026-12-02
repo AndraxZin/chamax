@@ -37,3 +37,8 @@ build/
 
 ### Mac OS ###
 .DS_Store
+### Chamax ###
+# senha do banco: nunca no Git
+config.properties
+# configurações locais do IntelliJ (ele recria a partir do pom.xml)
+.idea/
