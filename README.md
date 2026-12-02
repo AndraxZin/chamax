@@ -97,6 +97,7 @@ A conexão e a estrutura do DAO e da tela partiram do código da Aula 9 do profe
 ## Documentos
 
 - [Artigo (PDF)](docs/Artigo_Chamax_CaioAndrax.pdf) e [versão editável (DOCX)](docs/Artigo_Chamax_CaioAndrax.docx)
+- [Slides da apresentação (PDF)](docs/Slides_Chamax_CaioAndrax.pdf)
 - [Diagrama de classes](docs/diagrama-classes.png)
 - [Modelo do banco](docs/modelo-banco.png)
 
